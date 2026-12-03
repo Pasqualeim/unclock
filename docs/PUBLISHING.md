@@ -178,7 +178,7 @@ Obbligatorio per gli account personali. Senza, il pulsante per la produzione res
 In ordine di affidabilità:
 
 1. **Amici, familiari, colleghi** con Android. Le persone che conosci restano iscritte per 14 giorni.
-2. **Colleghi di corso o community** di cui fai parte (gruppi WhatsApp/Telegram, Discord, un gruppo LinkedIn).
+2. **Colleghi di corso o community** di cui fai parte (gruppi WhatsApp, Discord, un gruppo LinkedIn).
 3. **Scambio di test tra sviluppatori**: community come r/AndroidClosedTesting su Reddit, dove ci si testa a vicenda le app. Funziona ma richiede di ricambiare.
 4. **Servizi a pagamento** che forniscono tester: esistono, ma usali con cautela. Google chiede tester veri che usano l'app; account finti o inattivi possono far rifiutare la richiesta di produzione.
 

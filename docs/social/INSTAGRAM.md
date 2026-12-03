@@ -1,6 +1,6 @@
 # Instagram
 
-Profilo per trovare tester durante la fase di test (ROADMAP, sezione 0). Il tono è quello della pagina tester: Pasquale racconta cosa sta costruendo e cosa impara, errori compresi, e chiede aiuto. Niente "gratis", niente urgenza, niente inviti da pubblicità. Nessuna promessa di email: le novità stanno su Telegram.
+Profilo per trovare tester durante la fase di test (ROADMAP, sezione 0). Il tono è quello della pagina tester: Pasquale racconta cosa sta costruendo e cosa impara, errori compresi, e chiede aiuto. Niente "gratis", niente urgenza, niente inviti da pubblicità. Nessuna promessa di email: le novità stanno su X.
 
 ## Profilo
 
@@ -71,9 +71,9 @@ Immagine: `home-it.webp` (la schermata Oggi).
 >
 > Se hai un telefono Android e ti va, il link è nella bio: lasci l'email del tuo account Google, entri nel gruppo dei tester e la installi dal Play Store. L'email mi serve solo per il gruppo, non ti scrivo.
 >
-> Se qualcosa non va, scrivimelo qui o su Telegram.
+> Se qualcosa non va, scrivimelo qui o su X.
 >
-> Sul canale Telegram (t.me/unclock_it) racconto i progressi, anche quelli andati storti.
+> Su X (x.com/Pasquale_im) racconto i progressi, anche quelli andati storti.
 
 Hashtag, uno o due gruppi al massimo: `#android #tempolibero #disconnessione #worklifebalance #indiedev`
 

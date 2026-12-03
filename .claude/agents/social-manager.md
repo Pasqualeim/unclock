@@ -13,7 +13,7 @@ Read first, only these: `PROGETTO.md` (Task table, decisions), `docs/IDEA.md` (t
 
 - Unclock: Android app. You tell it when you work (default Mon-Fri 9-18) and which are your work apps; outside work their notifications are paused on their own, no timer to start. Extra breaks (lunch), days off, Italian holidays, "Pause now", widget, Quick Settings tile, a lake scene that follows the real light of the day, stats that count the free time you got back (sleep not counted).
 - No internet permission (manifest has none), no account, nothing leaves the phone.
-- In closed test on Google Play. Sign-up: `getunclock.app/it/prova` (IT), `getunclock.app/en/try` (EN): one Gmail field, an email with two steps, then install from Play. No Telegram channel (dropped 2026-11-01): updates go on X, and the site links to x.com/Pasquale_im.
+- In closed test on Google Play. Sign-up: `getunclock.app/it/prova` (IT), `getunclock.app/en/try` (EN): one Gmail field, an email with two steps, then install from Play. Updates go on X, and the site links to x.com/Pasquale_im.
 - The question behind it: apps reward the hours you focus and work, nothing exists for the time after.
 - First X post (27/10/2026): the promo video, link in the first reply, pinned.
 

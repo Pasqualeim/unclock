@@ -50,7 +50,7 @@ Regole a ogni giro, anche se un venerdì salta o la pianificata parte due volte:
 - Contenuti secondo `docs/IDEA.md` (tempo libero, mai riposo come premio, mai il lavoro che manca); tono da persona che condivide un'idea, niente vendita, mai "gratis".
 - Ogni testo passa da humanizer. Link sempre nella prima risposta, mai nel post.
 - Schermate solo con dati di esempio, mai notifiche vere; se l'immagine mostra dati di esempio lo dice.
-- Grafica e video su Opus. Mai pubblicare subito (`shareNow`): solo post programmati. Niente Telegram, Reddit, email.
+- Grafica e video su Opus. Mai pubblicare subito (`shareNow`): solo post programmati. Niente Reddit, email.
 
 ## Il prompt
 

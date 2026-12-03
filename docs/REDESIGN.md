@@ -1,6 +1,6 @@
 # Nook 2: più pause, statistiche
 
-Piano del rifacimento (fase di test, punto 1 della roadmap). Stato: **fatto** (più pause, storico, tre schede, revisione dei testi); il sito è il prossimo passo; Google Play per ultimo, dopo il test via Telegram/email.
+Piano del rifacimento (fase di test, punto 1 della roadmap). Stato: **fatto** (più pause, storico, tre schede, revisione dei testi); il sito è il prossimo passo; Google Play per ultimo, dopo il test via X/email.
 
 > **Aggiornamento (ottobre 2026):** il modello sotto è quello di partenza. Oggi l'utente imposta **quando lavora** (`work_schedule`, `data/WorkSchedule.kt`) e le pause fuori dal lavoro (sera, giorni liberi) sono generate; le pause create a mano restano per il resto (pranzo). Vedi `CLAUDE.md`.
 
